@@ -4,7 +4,7 @@ const CACHE = 'puzzle-gym-v1';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './data/words.json', './data/categories.json']).catch(() => {})),
+    caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './data/words.json', './data/categories.json', './data/wend.json']).catch(() => {})),
   );
   self.skipWaiting();
 });

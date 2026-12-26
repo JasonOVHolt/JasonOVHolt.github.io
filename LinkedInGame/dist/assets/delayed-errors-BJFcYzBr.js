@@ -1,0 +1,1 @@
+class e{constructor(t){this.repaint=t,this.shown=new Set,this.timer=0}update(t){clearTimeout(this.timer),this.shown=new Set([...this.shown].filter(s=>t.has(s))),t.size>this.shown.size&&(this.timer=window.setTimeout(()=>{this.shown=t,this.repaint()},2500))}destroy(){clearTimeout(this.timer)}}export{e as D};

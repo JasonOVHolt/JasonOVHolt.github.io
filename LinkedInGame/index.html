@@ -1,14 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Puzzle Gym</title>
-  <!-- Lets /LinkedInGame/ work as a link; the built game lives in dist/ -->
-  <meta http-equiv="refresh" content="0; url=dist/">
-  <link rel="canonical" href="dist/">
-  <script>location.replace("dist/" + location.hash);</script>
-</head>
-<body>
-  <p><a href="dist/">Open Puzzle Gym</a></p>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Unlimited random logic and word puzzles for practice." />
+    <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Puzzle Gym</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Puzzle Gym needs JavaScript to build puzzles.</noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
 </html>
